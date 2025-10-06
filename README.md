@@ -4,7 +4,7 @@ A command-line utility for Windows designed to automate the creation of a new di
 
 -----
 
-## ** Disclaimer**
+## **Disclaimer**
 
 **This is a powerful tool that directly modifies your system's disk partition structure. Incorrect use can lead to irreversible data loss and may render your operating system unbootable. The author is not responsible for any damage caused by the use of this software. Use it at your own risk and only if you fully understand what it does. Always back up your data before performing any disk operations.**
 
